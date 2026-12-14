@@ -11,7 +11,7 @@ const panels = [
     eyebrow: '01 / quem tá digitando',
     title: 'Oi, eu sou o Guilherme.',
     text: [
-      `Comecei em ${site.since} como dev e assistente de marketing ao mesmo tempo: landing pages de um lado, Google Ads e Analytics do outro. Daí o apelido. São ${yearsCoding}+ anos entre agência, sites e produto.`,
+      `Comecei em ${site.since} como dev e assistente de marketing ao mesmo tempo: landing pages de um lado, Google Ads e Analytics do outro. Daí o apelido. São ${yearsCoding}+ anos entre agência, sites, sistemas e produto.`,
       'Eu traduzo briefing em código. E código em resultado.',
     ],
   },
@@ -140,7 +140,7 @@ export function Stage({ ready }: { ready: boolean }) {
 
           <div className="hero__bottom">
             <p className="hero__lead">
-              Sites, landing pages e e-commerces feitos por quem fala a língua do briefing <em>e</em> a do código.
+              Sites, landing pages e sistemas feitos por quem fala a língua do briefing <em>e</em> a do código.
             </p>
             <p className="hero__hint mono" aria-hidden="true">
               role para ligar <span>↓</span>

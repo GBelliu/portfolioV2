@@ -43,9 +43,9 @@ export const services: Service[] = [
     color: 'var(--pink)',
   },
   {
-    title: 'Plataformas & produto',
+    title: 'Sistemas & plataformas',
     label: 'PRODUTO_SAAS.APP',
-    description: 'Front-end de produto com componentes reutilizáveis, testes e documentação, do jeito que escala.',
+    description: 'Sistemas e SaaS com componentes reutilizáveis, testes e documentação, do jeito que escala.',
     tags: ['Design system', 'Storybook', 'Cypress'],
     color: 'var(--paper)',
   },
