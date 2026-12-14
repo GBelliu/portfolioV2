@@ -20,16 +20,28 @@ export interface LabProject {
 
 export const projects: Project[] = [
   {
-    slug: 'area-incrivel',
-    title: 'Área Incrível',
-    kind: 'Site institucional',
-    year: 2024,
-    partner: 'Grupo MNGT',
+    slug: 'cashing',
+    title: 'Cashing',
+    kind: 'SaaS · Conversão e CRM',
+    year: 2026,
+    partner: 'Mizui',
     summary:
-      'Site da incorporadora Área Incrível, focado no institucional e na vitrine dos empreendimentos em lançamento.',
-    stack: ['React', 'TypeScript', 'Vite', 'Styled Components'],
-    url: 'https://area-incrivel.vercel.app/',
-    image: '/projects/area-incrivel.webp',
+      'Plataforma de conversão e CRM para e-commerce, com cupons, brindes, recuperação de carrinho e fluxos de WhatsApp e e-mail.',
+    stack: ['Nuxt', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Laravel'],
+    url: 'https://app.cashing.com.br/',
+    image: '/projects/cashing.webp',
+  },
+  {
+    slug: 'ishorts',
+    title: 'iShorts',
+    kind: 'SaaS · Video commerce',
+    year: 2026,
+    partner: 'Mizui',
+    summary:
+      'App de video commerce que permite às lojas virtuais publicar vídeos curtos compráveis, em widget flutuante, stories e carrossel.',
+    stack: ['Laravel', 'Vue 3', 'TypeScript', 'Inertia', 'Tailwind CSS', 'Preact'],
+    url: 'https://ishorts.com.br/',
+    image: '/projects/ishorts.webp',
   },
   {
     slug: 'mubec',
