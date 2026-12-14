@@ -76,7 +76,7 @@ export function Projects() {
                   Arquivos <em>recentes</em>
                 </>
               }
-              intro="Alguns sites e landing pages que coloquei no ar para marcas e agências. Clique numa janela pra abrir."
+              intro="Sites, landing pages e sistemas que coloquei no ar para marcas, agências e produtos. Clique numa janela pra abrir."
             />
             <p className="projects__hint mono" aria-hidden="true">
               arraste o scroll →
